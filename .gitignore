@@ -1,0 +1,13 @@
+# Course dataset and generated data (not redistributed)
+*.csv
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated plots
+*.png
+
+# OS
+.DS_Store
